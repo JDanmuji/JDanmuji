@@ -43,13 +43,6 @@
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Loki](https://img.shields.io/badge/Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-## 공개 프로젝트
-
-| 프로젝트 | 소개 |
-| --- | --- |
-| [마실가실](https://github.com/JDanmuji/springboot-msgs-trip-project) | 여행 일정 관리와 커뮤니티 기능을 갖춘 Spring Boot 팀 프로젝트 |
-| [하루한줌](https://github.com/JDanmuji/spring-hrhz-jewelry-project) | Spring 기반 주얼리 커머스 팀 프로젝트 |
-
 ## GitHub 활동
 
 ![GitHub 활동 통계](https://github-readme-stats.vercel.app/api?username=JDanmuji&show_icons=true&theme=gruvbox_light&hide_border=true)
