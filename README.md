@@ -45,5 +45,5 @@
 
 ## GitHub 활동
 
-![GitHub 활동 통계](https://github-readme-stats.vercel.app/api?username=JDanmuji&show_icons=true&theme=gruvbox_light&hide_border=true)
+[GitHub 기여 내역 보기](https://github.com/JDanmuji#contributions)
 ![공개 저장소 언어 구성](https://github-readme-stats.vercel.app/api/top-langs/?username=JDanmuji&hide=jupyter%20notebook&layout=compact&theme=gruvbox_light&hide_border=true)
